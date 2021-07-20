@@ -1,4 +1,4 @@
-1. Individuals and interactions over processes and tools - facilitates innovation (improvisation and improvement). keep you on track with industrial standards, risks, benefits, ...
+1. Individuals and interactions over processes and tools - facilitates innovation (improvisation and improvement). keep you on track with industrial standards, risks, benefits, ... Requires trust in individuals - Delegate and empower with decision making and be supportive.
 1. Working software over comprehensive documentation - self-demonstration, ease of understanding, hands on training, visualization of progress. facilitates a value driven, efficient and apt product/feature for the particular use case or market requirement. 
 1. Customer collaboration over contract negotiation - facilitates in producing valuable product for customer and faster decision about features (pivot or persevere). facilitates in creating a valuable product faster. you get faster feedback leading to efficient product development
 1. Responding to change over following a plan - automatically satisfied if top 3 are satisfied.
